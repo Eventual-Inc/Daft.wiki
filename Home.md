@@ -8,7 +8,7 @@ We have 3 tiers of contributors: Daft Newbie, Daft Roadie, Daft Punq. Level up a
 
 Before you dive in, please read the [Code of Conduct](https://github.com/Eventual-Inc/Daft/blob/main/CODE_OF_CONDUCT.md) and [Contributing Guide](https://github.com/Eventual-Inc/Daft/blob/main/CONTRIBUTING.md). 
 
-Open your first issue or submit your first PR to get started. We have several issues labeled [`good first issue`](https://github.com/Eventual-Inc/Daft/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22good%20first%20issue%22) that are a great place to start. Feel free to join our [Daft Slack Community](www.daft.ai/slack) if you have questions. Our team is happy to provide guidance, help scope the work, and review PRs. You can contribute in many ways, not limited to:
+Open your first issue or submit your first PR to get started. We have several issues labeled [`good first issue`](https://github.com/Eventual-Inc/Daft/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22good%20first%20issue%22) that are a great place to start. Feel free to join our [Daft Slack Community](https://www.daft.ai/slack) if you have questions. Our team is happy to provide guidance, help scope the work, and review PRs. You can contribute in many ways, not limited to:
 
 - **Code Contribution** — Bug fixes, features, optimizations
 - **Documentation** — API docs, tutorials, examples
@@ -46,7 +46,7 @@ We'd like to thank the following Daft Punqs for your continuous support and deep
 
 ## FAQ
 
-_**I have questions about contributing, who should I reach out to?**_ Join our [Daft Slack community](www.daft.ai/slack) and reach out to any Daft developer for guidance.
+_**I have questions about contributing, who should I reach out to?**_ Join our [Daft Slack community](https://www.daft.ai/slack) and reach out to any Daft developer for guidance.
 
 _**What are the rules for participating in the Daft Community?**_ Here is our [Code of Conduct](https://github.com/Eventual-Inc/Daft/blob/main/CODE_OF_CONDUCT.md) which outlines the expectations for all community members.
 
