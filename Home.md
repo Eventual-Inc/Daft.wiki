@@ -58,8 +58,8 @@ _**How can I advance tiers?**_ Tiers are based on meaningful contributions over 
 
 - [Contributing Guide](https://github.com/Eventual-Inc/Daft/blob/main/CONTRIBUTING.md)
 - [Code of Conduct](https://github.com/Eventual-Inc/Daft/blob/main/CODE_OF_CONDUCT.md)
-- [Documentation](docs.daft.ai)
+- [Documentation](https://docs.daft.ai)
 - [Quickstart](https://docs.daft.ai/en/stable/quickstart/)
-- [Daft Slack Community](www.daft.ai/slack)
+- [Daft Slack Community](https://www.daft.ai/slack)
 
 Ready to join the band of Daft Punqs? [Open an issue](https://github.com/Eventual-Inc/Daft/issues) or [submit a PR](https://github.com/Eventual-Inc/Daft/pulls) to get started!
