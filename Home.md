@@ -1,6 +1,6 @@
-# Daft Punqs Contributor Program
+# Daft Punqs Contributor Community
 
-Our Daft Punqs contributor program recognizes and supports our amazing community of contributors who have helped get the project to where it is today. Whether you are submitting your first PR or contributing documentation, there is a place for you in our growing contributor community.
+Our Daft Punqs contributor community recognizes and supports our amazing community of contributors who have helped get the project to where it is today. Whether you are submitting your first PR or contributing documentation, there is a place for you in our growing contributor community.
 
 ## Join the band of Daft Punqs!
 
