@@ -40,7 +40,7 @@ We'd like to thank the following Daft Punqs for your continuous support and deep
 | [jay-ju](https://github.com/jay-ju) | Juke Jian | Bytedance |
 | [plotor](https://github.com/plotor) | Zhenchao Wang | Bytedance |
 | [mcember](https://github.com/mcember) | Matt Cember | Amazon |
-| [stayrascal](https://github.com/stayrascal) | | |
+| [stayrascal](https://github.com/stayrascal) | Zhiping Wu | Bytedance |
 
 [You can view all of Daft's contributors on Github.](https://github.com/Eventual-Inc/Daft/graphs/contributors)
 
