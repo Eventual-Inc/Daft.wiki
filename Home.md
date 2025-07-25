@@ -37,7 +37,7 @@ We'd like to thank the following Daft Punqs for your continuous support and deep
 | [advancedxy](https://github.com/advancedxy) | Xianjin Ye | Bytedance |
 | [conradsoon](https://github.com/conradsoon) | | |
 | [NellyWhads](https://github.com/NellyWhads) | | |
-| [jay-ju](https://github.com/jay-ju) | Juke Jian | Bytedance |
+| [jay-ju](https://github.com/jay-ju) | Kejian Ju | Bytedance |
 | [plotor](https://github.com/plotor) | Zhenchao Wang | Bytedance |
 | [mcember](https://github.com/mcember) | Matt Cember | Amazon |
 | [stayrascal](https://github.com/stayrascal) | Zhiping Wu | Bytedance |
