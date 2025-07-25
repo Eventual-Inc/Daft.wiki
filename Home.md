@@ -8,7 +8,7 @@ We have 3 tiers of contributors: Daft Newbie, Daft Roadie, Daft Punq. Level up a
 
 Before you dive in, please read the [Code of Conduct](https://github.com/Eventual-Inc/Daft/blob/main/CODE_OF_CONDUCT.md) and [Contributing Guide](https://github.com/Eventual-Inc/Daft/blob/main/CONTRIBUTING.md). 
 
-Open your first issue or submit your first PR to get started. We have several issues labeled [`good first issue`](https://github.com/Eventual-Inc/Daft/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22good%20first%20issue%22) that are a great place to start. Feel free to join our [Daft Slack Community](https://www.daft.ai/slack) if you have questions. Our team is happy to provide guidance, help scope the work, and review PRs. You can contribute in many ways, not limited to:
+Open your first issue or submit your first PR to get started. Issues labeled [`good first issue`](https://github.com/Eventual-Inc/Daft/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22good%20first%20issue%22) and [`help wanted`](https://github.com/Eventual-Inc/Daft/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22help%20wanted%22) are a great place to start. Feel free to join our [Daft Slack Community](https://www.daft.ai/slack) if you have questions. Our team is happy to provide guidance, help scope the work, and review PRs. You can contribute in many ways, not limited to:
 
 - **Code Contribution** — Bug fixes, features, optimizations
 - **Documentation** — API docs, tutorials, examples
