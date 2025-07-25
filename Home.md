@@ -34,7 +34,7 @@ We'd like to thank the following Daft Punqs for your continuous support and deep
 | [ConeyLiu](https://github.com/ConeyLiu) | Xianyang Liu | Tencent |
 | [ukclivecox](https://github.com/ukclivecox) | Clive Cox | decision computing |
 | [datanikkthegreek](https://github.com/datanikkthegreek) | Nikolaos Servos | Databricks |
-| [advancedxy](https://github.com/advancedxy) | Xianjin Ye | Bytedance |
+| [advancedxy](https://github.com/advancedxy) | Xianjin Ye | |
 | [conradsoon](https://github.com/conradsoon) | | |
 | [NellyWhads](https://github.com/NellyWhads) | | |
 | [jay-ju](https://github.com/jay-ju) | Kejian Ju | Bytedance |
