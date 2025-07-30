@@ -36,7 +36,7 @@ We'd like to thank the following Daft Punqs for your continuous support and deep
 | [datanikkthegreek](https://github.com/datanikkthegreek) | Nikolaos Servos | Databricks |
 | [advancedxy](https://github.com/advancedxy) | Xianjin Ye | |
 | [conradsoon](https://github.com/conradsoon) | | |
-| [NellyWhads](https://github.com/NellyWhads) | | |
+| [NellyWhads](https://github.com/NellyWhads) | Neil Wadhvana | |
 | [jay-ju](https://github.com/jay-ju) | Kejian Ju | Bytedance |
 | [plotor](https://github.com/plotor) | Zhenchao Wang | Bytedance |
 | [mcember](https://github.com/mcember) | Matt Cember | Amazon |
