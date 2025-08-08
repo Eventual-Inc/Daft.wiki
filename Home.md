@@ -30,7 +30,7 @@ We'd like to thank the following Daft Punqs for your continuous support and deep
 | [amitschang](https://github.com/amitschang) | Arik Mitschang | The Johns Hopkins University |
 | [anmolsingh20](https://github.com/anmolsingh20) | Anmol Singh | |
 | [vicky1999](https://github.com/vicky1999) | Vignesh Ravi | |
-| [anilmenon](https://github.com/anilmenon) | Anil Menon | Databricks |
+| [anilmenon14](https://github.com/anilmenon14) | Anil Menon | Databricks |
 | [ConeyLiu](https://github.com/ConeyLiu) | Xianyang Liu | Tencent |
 | [ukclivecox](https://github.com/ukclivecox) | Clive Cox | decision computing |
 | [datanikkthegreek](https://github.com/datanikkthegreek) | Nikolaos Servos | Databricks |
